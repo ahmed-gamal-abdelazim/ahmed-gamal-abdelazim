@@ -4,61 +4,78 @@
 
 **AI Automation & Solutions Engineer**
 
-I build intelligent applications, multi-tenant SaaS products and business automation systems that turn operational complexity into usable software.
+Artificial intelligence · Software architecture · Business automation
 
-## About me
+I approach engineering at the intersection of intelligent systems, software development and business requirements. My focus is translating complex problems into practical, maintainable technology solutions.
 
-My background in telecommunications and communications engineering informs a systems-oriented approach to software. Before building business applications, I spent approximately two years in e-commerce operations, coordinating workflows involving around 20,000 orders across customer service, confirmation, moderation and shipping.
+## ◈ About
 
-That experience shapes how I approach engineering: understand the workflow, identify friction, design the system, and build around the people who use it.
+With a background in telecommunications and communications engineering, I bring a systems-oriented perspective to software and automation. I value thoughtful architecture, clear interfaces, reliable integrations and technology that serves a meaningful purpose.
 
-## Selected engineering work
+## ◈ Engineering focus
 
-### 01 / E-commerce operations SaaS
+| | Competency | Focus |
+| :---: | --- | --- |
+| 🧠 | **Intelligent systems** | AI-powered applications and context-aware automation |
+| ◇ | **Software architecture** | Modular systems, SaaS architecture and data boundaries |
+| 🔗 | **Systems integration** | Connecting APIs, platforms and services |
+| ⚙️ | **Business automation** | Translating requirements into efficient digital workflows |
+| 🛡️ | **Engineering quality** | Security, performance, maintainability and testing |
+| ◎ | **Product engineering** | Connecting technical decisions with business and user needs |
 
-A multi-tenant operations platform designed to unify order confirmation, CRM, customer messaging, shipment tracking and operational reporting.
+## ◈ Technology toolkit
 
-- **Architecture:** React and TypeScript frontend, NestJS API, PostgreSQL and Supabase.
-- **Engineering focus:** tenant-scoped authorization, role-based permissions, row-level security, real-time updates and integration boundaries.
-- **Automation:** messaging and logistics integrations, webhook-driven workflows, AI-assisted customer communication and MCP connectivity.
-- **Business objective:** reduce fragmented workflows and give operations teams a shared view of customer and order activity.
+Technologies I work with and capabilities I continue to develop.
 
-### 02 / AI-assisted clinical nutrition platform
+### AI & automation
 
-A healthcare workflow application designed to help nutrition professionals organize patient intake, manage follow-ups and prepare personalized nutrition plans.
+![OpenAI](https://img.shields.io/badge/OpenAI-263449?style=flat-square&logo=openai&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-263449?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-263449?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-263449?style=flat-square&logo=openai&logoColor=white)
 
-- **Engineering focus:** structured intake, responsive professional interfaces and AI-assisted workflows with manual alternatives.
-- **Business objective:** reduce repetitive administrative work while keeping professional judgment central to nutrition planning.
+LLM applications · Context-aware workflows · Prompt engineering · Human oversight
 
-Both projects are private. These summaries intentionally omit proprietary code, client identities and sensitive data. Business objectives are not claims of measured outcomes.
+### Application engineering
 
-## Engineering capabilities
+![React](https://img.shields.io/badge/React-087ea4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-78651b?style=flat-square&logo=javascript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6254b8?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-387d43?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-b51e46?style=flat-square&logo=nestjs&logoColor=white)
 
-| Area | Hands-on experience |
-| --- | --- |
-| AI & automation | OpenAI API, LLM applications, prompt engineering, context-aware assistance, MCP, workflow automation |
-| Frontend | React, TypeScript, JavaScript, Vite, TanStack Query, HTML, CSS, responsive UI, PWA, design systems |
-| Backend | Node.js, NestJS, REST APIs, webhooks, authentication, RBAC, workflow orchestration |
-| Data | PostgreSQL, Supabase, RLS, relational modeling, migrations, tenant isolation, realtime, caching |
-| Infrastructure | Railway, Vercel, Render, Cloudflare, Workers, CDN, DNS, deployment and environment configuration |
-| Integrations | Meta Graph API, Messenger, Instagram Messaging, WhatsApp Cloud API, logistics and email APIs |
-| Engineering practice | System design, API architecture, access control, performance auditing, testing, debugging, Git and documentation |
-| Product & operations | SaaS, CRM, requirements analysis, e-commerce operations, KPI design and process optimization |
-| Development tools | Claude Code, OpenAI Codex, ChatGPT and agent-assisted development workflows |
+REST APIs · Responsive UI · TanStack Query · PWA · Design systems · Webhooks
 
-**Foundations and ongoing learning:** infrastructure as code, application monitoring, distributed caching, scalability and reliability engineering, and systematic AI evaluation.
+### Data & architecture
 
-## Engineering philosophy
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-217b58?style=flat-square&logo=supabase&logoColor=white)
 
-- Start with the business problem, not the technology.
-- Make authorization, data boundaries and failure handling explicit.
-- Use AI where it improves a workflow; preserve human oversight where judgment matters.
-- Favor maintainable architecture, measurable outcomes and incremental delivery.
+Relational modeling · RLS · RBAC · Multi-tenancy · Realtime · Migrations · Caching
 
-## Current interests
+### Cloud & delivery
 
-Reliable AI integrations · Intelligent business systems · SaaS architecture · Event-driven automation · Operational analytics
+![Cloudflare](https://img.shields.io/badge/Cloudflare-b65b14?style=flat-square&logo=cloudflare&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-263449?style=flat-square&logo=railway&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-222222?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-263449?style=flat-square&logo=render&logoColor=white) ![Git](https://img.shields.io/badge/Git-b7432d?style=flat-square&logo=git&logoColor=white)
 
-## Connect
+Cloud deployment · Workers · CDN · DNS · Environment configuration
 
-[GitHub](https://github.com/ahmed-gamal-abdelazim) · Open to conversations about AI solutions, automation engineering and product-oriented software development.
+### Systems integration
+
+![Meta](https://img.shields.io/badge/Meta-0866ff?style=flat-square&logo=meta&logoColor=white) ![Messenger](https://img.shields.io/badge/Messenger-3059ba?style=flat-square&logo=messenger&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-a83375?style=flat-square&logo=instagram&logoColor=white) ![WhatsApp](https://img.shields.io/badge/WhatsApp-217b58?style=flat-square&logo=whatsapp&logoColor=white)
+
+Third-party APIs · Event-driven workflows · Email integrations
+
+### Engineering & product practices
+
+System design · Technical documentation · Debugging · Software testing · Requirements analysis · KPI design · Product strategy · Agent-assisted development
+
+### Foundations & ongoing learning
+
+Infrastructure as Code · Application monitoring · Distributed caching · Scalability and reliability engineering · AI evaluation
+
+## ◈ Engineering principles
+
+> Understand the problem. Design with intention. Build for reliability.
+
+**01** — Business value before technical complexity.  
+**02** — Explicit security and data boundaries.  
+**03** — Human oversight where AI supports decisions.  
+**04** — Maintainability, measurement and continuous improvement.
+
+## ◈ Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-263449?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmed-gamal-abdelazim)
+
+Open to professional conversations about AI solutions, systems engineering and intelligent automation.
