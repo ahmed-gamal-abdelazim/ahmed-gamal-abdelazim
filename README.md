@@ -23,9 +23,9 @@ With a background in telecommunications and communications engineering, I bring 
 | 🛡️ | **Engineering quality** | Security, performance, maintainability and testing |
 | ◎ | **Product engineering** | Connecting technical decisions with business and user needs |
 
-## ◈ Technology toolkit
+## ◈ Practical technology toolkit
 
-Technologies I work with and capabilities I continue to develop.
+Technologies and methods used in hands-on work.
 
 ### AI & automation
 
@@ -64,6 +64,44 @@ System design · Technical documentation · Debugging · Software testing · Req
 ### Foundations & ongoing learning
 
 Infrastructure as Code · Application monitoring · Distributed caching · Scalability and reliability engineering · AI evaluation
+
+## ◈ Role-aligned technical development
+
+A broader competency map for AI Automation & Solutions Engineering. The tools and methods below are learning and exploration targets, not claims of production experience or certifications.
+
+### Applied AI & agent engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-263449?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-263449?style=flat-square&logo=huggingface&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+
+RAG · Embeddings · Semantic and hybrid retrieval · Vector search · Tool calling · Structured outputs · Agent orchestration · Multi-agent patterns · Model routing · Context engineering · Multimodal AI · Fine-tuning fundamentals
+
+### Workflow automation & integration
+
+![n8n](https://img.shields.io/badge/n8n-b74761?style=flat-square&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make-6336a0?style=flat-square&logo=make&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-b95015?style=flat-square&logo=zapier&logoColor=white)
+
+Process mapping · BPMN · RPA fundamentals · Low-code automation · Scheduled jobs · Event triggers · OAuth 2.0 · OpenAPI · GraphQL · Idempotency · Retries · Rate limits · Human approval workflows
+
+### Data engineering & distributed systems
+
+![Redis](https://img.shields.io/badge/Redis-a62929?style=flat-square&logo=redis&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-263449?style=flat-square&logo=qdrant&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-263449?style=flat-square&logo=apachekafka&logoColor=white)
+
+ETL/ELT · Data validation · Vector databases · Message queues · Pub/sub · Background workers · Distributed caching · Data governance
+
+### Cloud, DevOps & platform engineering
+
+![AWS](https://img.shields.io/badge/AWS-263449?style=flat-square&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-263449?style=flat-square&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-263449?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2468a0?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326ce5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-6549a3?style=flat-square&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-263449?style=flat-square&logo=githubactions&logoColor=white)
+
+Linux · CI/CD · Infrastructure as Code · Containers · Serverless · Networking · Load balancing · Secrets management · Observability · Disaster recovery · Cost optimization
+
+### AI reliability, security & governance
+
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-263449?style=flat-square&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-263449?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-263449?style=flat-square&logo=grafana&logoColor=white)
+
+LLM evaluation · Groundedness · Regression testing · Prompt injection defenses · Guardrails · PII protection · Audit trails · Token and latency budgets · LLMOps · OWASP principles · Least privilege · Threat modeling
+
+### Solutions architecture & consulting
+
+Discovery workshops · Stakeholder management · Functional and non-functional requirements · Architecture diagrams · Proofs of concept · Build vs. buy · Integration design · Technical trade-offs · ROI and TCO analysis · Acceptance criteria · Change management · Technical presentations
 
 ## ◈ Engineering principles
 
